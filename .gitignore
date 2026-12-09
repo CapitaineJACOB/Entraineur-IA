@@ -1,0 +1,33 @@
+# ============================================================
+#  Entraineur IA - fichiers a ne pas publier sur GitHub
+# ============================================================
+
+# Environnements Python et caches
+gguf-env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Modeles, checkpoints et exports volumineux
+llama.cpp/
+merged-models/
+qwen-lora-checkpoints/
+gguf-export/
+mes-ia/
+
+# Donnees personnelles et reglages locaux
+data/
+projets.json
+user_settings.json
+diagnostic_crash.log
+*.log
+
+# Sorties de build
+build/
+dist/
+*.spec
+
+# Systeme
+Thumbs.db
+desktop.ini
+.DS_Store

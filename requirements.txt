@@ -1,0 +1,22 @@
+# ============================================================
+#  Entraineur IA - dependances Python
+# ============================================================
+#  PyTorch et torchvision sont installes par
+#  Installer_Dependances.bat (version CUDA ou CPU).
+#  llama-cpp-python est optionnel et installe separement.
+# ============================================================
+
+# Interface graphique
+customtkinter==6.0.0
+pillow==12.3.0
+numpy==2.4.6
+
+# Entrainement LoRA / inference HuggingFace
+transformers==5.24.1
+peft==0.22.0
+trl==1.19.0
+datasets==5.0.1
+accelerate==1.16.0
+bitsandbytes==0.50.2
+safetensors==0.8.0
+sentencepiece==0.2.2

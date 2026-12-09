@@ -1,0 +1,101 @@
+============================================================
+  ENTRAÎNEUR IA — GUIDE DE DÉMARRAGE
+============================================================
+
+Bienvenue ! Cette application te permet de créer et d'entraîner
+tes propres IA locales (fine-tuning LoRA), puis de les exporter
+en GGUF pour les utiliser dans LM Studio, llama.cpp, etc.
+
+------------------------------------------------------------
+1. PREMIER LANCEMENT
+------------------------------------------------------------
+- Double-clique sur « EntraineurIA.exe ».
+- Si Python 3.11 n'est pas installé, « Installer_Dependances.bat »
+  le télécharge et l'installe automatiquement.
+- Au premier lancement, un guide interactif s'ouvre et présente
+  chaque section : Accueil, Chat, Dataset, Entraînement,
+  Bibliothèque, Modèle, Export GGUF et Paramètres.
+- Tu peux passer le guide avec « Passer le tutoriel » ou le
+  rouvrir plus tard avec « ❓ Tutoriel » dans la barre latérale.
+- L'application crée aussi un projet vierge nommé « Mon IA »,
+  avec le créateur pré-rempli : « l'équipe de développement ».
+- L'accueil garde un mini-tutoriel visible avec les 4 étapes
+  principales.
+- L'installateur ajoute aussi un raccourci « Entraîneur IA » au
+  menu Démarrer. S'il manque, relance « Installer_Dependances.bat » :
+  il recrée le raccourci automatiquement.
+  Ensuite : touche Windows, puis tape « Entraineur IA ».
+- Le premier démarrage peut prendre une minute, le temps de charger
+  les bibliothèques d'IA.
+- Tu peux renommer ton IA dans l'onglet Chat, section Identité.
+
+Si l'application ne démarre pas :
+- Double-clique sur « Installer_Dependances.bat ».
+  Il installe Python 3.11.9 automatiquement s'il est absent,
+  puis les bibliothèques nécessaires.
+- Si l'installation automatique de Python échoue, installe-le
+  manuellement :
+  https://www.python.org/downloads/release/python-3119/
+  (coche « Add python.exe to PATH »)
+- Relance « EntraineurIA.exe ».
+
+------------------------------------------------------------
+2. CRÉER TON IA
+------------------------------------------------------------
+a) Onglet Chat :
+   - Donne un nom à ton IA (ex : Mon IA).
+   - Indique le créateur (pré-rempli : l'équipe de développement).
+   - Décris son style dans le prompt système si tu veux.
+   - Discute avec elle.
+   - Clique sur « Sauvegarder » pour ajouter la conversation
+     au dataset d'entraînement.
+
+b) Onglet Dataset :
+   - Vérifie, recherche ou supprime des exemples.
+   - Tu peux importer un fichier .jsonl.
+   - Le bouton « Anciennes identités » nettoie les anciens
+     exemples d'identité.
+
+c) Onglet Entraînement :
+   - Choisis le modèle de base (il doit être compatible avec
+     ta carte graphique).
+   - Vérifie le dataset et les paramètres LoRA.
+   - Clique sur « Lancer l'entraînement ».
+   - La version entraînée apparaît dans la Bibliothèque.
+
+d) Onglet Bibliothèque :
+   - Charge une version pour discuter avec elle.
+   - Exporte-la en GGUF depuis l'onglet Export GGUF.
+
+------------------------------------------------------------
+3. MATÉRIEL CONSEILLÉ
+------------------------------------------------------------
+- Windows 10/11 64 bits.
+- Python 3.11.9 64 bits.
+- Carte NVIDIA avec au moins 6 Go de VRAM pour les petits
+  modèles (8 Go recommandés). Le CPU fonctionne mais est
+  beaucoup plus lent.
+- Pour l'export GGUF : Git, CMake et Visual Studio Build Tools
+  avec la charge « Développement Desktop en C++ ».
+
+------------------------------------------------------------
+4. OÙ SONT MES FICHIERS ?
+------------------------------------------------------------
+- data/              : datasets des projets (.jsonl)
+- mes-ia/            : versions d'IA entraînées
+- merged-models/     : modèles fusionnés
+- gguf-export/       : fichiers GGUF exportés
+- projets.json       : liste des projets et projet actif
+- user_settings.json : thème, langue, réglages
+
+Ces dossiers sont créés automatiquement au premier lancement.
+
+------------------------------------------------------------
+5. CRÉDITS
+------------------------------------------------------------
+Entraîneur IA — développé par Capitaine JACOB.
+Interface et moteur LoRA local, sans dépendance à un service
+en ligne pour l'entraînement.
+
+Bon entraînement !
+============================================================
