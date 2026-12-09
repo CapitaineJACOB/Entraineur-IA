@@ -93,4 +93,5 @@ publiés sur GitHub : le fichier `.gitignore` les exclut déjà.
 
 ## Crédits
 
-Entraîneur IA — développé par **Capitaine JACOB**.
+Entraîneur IA — développé par **Capitaine JACOB**
+Code - OpenCode
